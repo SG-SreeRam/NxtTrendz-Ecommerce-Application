@@ -1,0 +1,33 @@
+.cartSummaryContainer {
+  align-self: flex-end;
+}
+.CartSummaryHeading {
+  font-family: 'Roboto';
+  color: #616e7c;
+  font-size: 20px;
+  font-weight: 500;
+}
+.spanElement {
+  color: black;
+  font-weight: bold;
+  font-size: 25px;
+}
+.CartSummaryPara {
+  font-family: 'Roboto';
+  color: #616e7c;
+  font-size: 15px;
+  font-weight: 300;
+}
+.CartSummaryButton {
+  background-color: #0b69ff;
+  font-family: 'Roboto';
+  font-size: 25px;
+  font-weight: 500;
+  border-width: 0px;
+  border-radius: 5px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+  text-align: center;
+  color: #ffffff;
+}
